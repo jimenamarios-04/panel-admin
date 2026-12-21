@@ -4,7 +4,7 @@ Sitio público en `/` y panel en `/admin/` (pide contraseña).
 Desde el panel puedes editar **textos**, **servicios** y **galería de fotos y video**. Los datos de contacto (teléfono, dirección, correo) siguen fijos en `src/template.html`.
 
 ## Puesta en marcha (una sola vez)
-
+ 
 ### 1. Subir a GitHub
 Descomprime el zip y sube TODO el contenido a un repositorio (incluye `.gitignore`; no subas `node_modules`).
 
