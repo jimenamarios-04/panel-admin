@@ -1,0 +1,21 @@
+{
+  // El nombre debe ser igual al del Worker que ya creaste en Cloudflare.
+  "name": "morning-grass-3ac1",
+  "main": "src/worker.js",
+  "compatibility_date": "2025-09-01",
+  "assets": {
+    "directory": "./public",
+    "binding": "ASSETS",
+    // Estas rutas pasan primero por el Worker. Lo demás (fotos, panel) se sirve directo.
+    "run_worker_first": ["/", "/api/*", "/media/*"]
+  },
+  "kv_namespaces": [
+    {
+      // Aquí se guardan los textos, servicios, fotos y videos que edites en el panel.
+      "binding": "SITE",
+      // Pega aquí el ID del KV que creaste en Cloudflare (ver LEEME.md, paso 2).
+      "id": "PEGA_AQUI_EL_ID_DEL_KV"
+    }
+  ],
+  "observability": { "enabled": true }
+}

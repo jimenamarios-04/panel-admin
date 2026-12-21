@@ -1,0 +1,3 @@
+# Copia este archivo como ".dev.vars" para probar en tu computadora (npm run dev).
+# En Cloudflare la contraseña se guarda como secreto (ver LEEME.md), no en este archivo.
+ADMIN_PASSWORD=cambia-esta-contrasena
