@@ -14,7 +14,10 @@
       // Aquí se guardan los textos, servicios, fotos y videos que edites en el panel.
       "binding": "SITE",
       // Pega aquí el ID del KV que creaste en Cloudflare (ver LEEME.md, paso 2).
-      "id": "PEGA_AQUI_EL_ID_DEL_KV"
+      "id": ""kv_namespaces": [{
+                    "binding": "KV_BINDING",
+                    "id": "bd328a04b8b9499abd702b84c853f30f"
+                 }]"
     }
   ],
   "observability": { "enabled": true }
